@@ -73,7 +73,7 @@
 
 ### Sky with box.conf 的说明
 
-与 [Sky Hemisphere.conf](7_3_Sky_Hemisphere#sky-with-boxconf的说明) 内容相同，请参照该部分。
+与 [Sky Hemisphere.conf](7_3_Sky_Hemisphere#Sky-with-boxconf的说明) 内容相同，请参照该部分。
 
 -----
 

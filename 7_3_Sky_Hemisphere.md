@@ -94,7 +94,7 @@
 
 ※ 效果请参照 [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作面板-右上) 的同名变形。
 
-### 关于 Sky with box.conf 的说明
+### Sky with box.conf 的说明
 
   　通过编辑 Sky with box.conf，可以使用自定义设置来启用 Sky Hemisphere。  
   　常用的设置可以通过将`Sky with box.fx`和`Sky with box.conf`另存为别名，或者复制整个文件夹并修改设置，以此作为预设使用。

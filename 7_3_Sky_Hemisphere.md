@@ -92,7 +92,7 @@
   | EnvSSSLight+<br>EnvSSSLight-   | 对次表面散射产生影响的光的强度 |
   | EnvRotateX<br>EnvRotateY<br>EnvRotateZ | Skybox的旋转。 |
 
-※ 效果请参照 [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作パネル-右上) 的同名变形。
+※ 效果请参照 [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour) 的同名变形。
 
 ### 关于 Sky with box.conf 的说明
 

@@ -120,7 +120,7 @@
   | EnvSpecLight+<br>EnvSpecLight- | 对高光产生影响的光的强度     |
   | EnvSSSLight+<br>EnvSSSLight-   | 对次表面散射产生影响的光的强度 |
 
-※ 效果请参照 [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作面板-右上) 的同名 morph。
+※ 效果请参照 [7_2_Helipad_GoldenHour](7_2_Helipad_GoldenHour#表情操作面板-右上) 的同名变形。
 
 #### 表情操作面板 左下
 

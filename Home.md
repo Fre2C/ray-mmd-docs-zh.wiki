@@ -1,6 +1,6 @@
 # 译者的话
 
-本文档是对gaj_cg的[ray-mmd-docs-ja](https://github.com/gaj-cg/ray-mmd-docs-ja/wiki)中文翻译，所以文档应基于日语文档的原作者的视角阅读。
+本文档是对gaj_cg的[ray-mmd-docs-ja](https://github.com/gaj-cg/ray-mmd-docs-ja/wiki)的中文翻译，所以文档应基于日语文档原作者的视角阅读。
 有翻译错误或不准确的地方以原日语文档为准。
 
 
@@ -42,7 +42,7 @@
    9-9. [Spot Light IES](9_9_Spot_Light_IES)  
    9-10. [Tube Light](9_10_Tube_Light)  
 10. [雾效](10_1_雾效)  
-11. [Main](11_1_main)  
+11. [Main](11_1_Main)  
 12. [阴影](12_1_阴影)  
 13. [轮廓线](13_1_轮廓线)  
 14. [扩展](14_1_扩展)  

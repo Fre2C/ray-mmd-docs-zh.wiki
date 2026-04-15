@@ -19,7 +19,7 @@
 [9-2 平行光 (Directional Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%902-%E5%B9%B3%E8%A1%8C%E5%85%89-(Directional-Light))  
 [9-3 圆盘区域光 (Disk Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%903-%E5%9C%86%E7%9B%98%E5%8C%BA%E5%9F%9F%E5%85%89-(Disk-Light))  
 [9-4 点光源 (Point Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%904-%E7%82%B9%E5%85%89%E6%BA%90-(Point-Light))  
-[9-5 点光源IES (Point Light IES)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%905-Time-of-day)  
+[9-5 点光源IES (Point Light IES)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%905-%E7%82%B9%E5%85%89%E6%BA%90IES-(Point-Light-IES))  
 [9-6 方形区域光 (Rectangle Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%906-%E6%96%B9%E5%BD%A2%E5%8C%BA%E5%9F%9F%E5%85%89-(Rectangle-Light))  
 [9-7 球形区域光 (Sphere Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%907-%E7%90%83%E5%BD%A2%E5%8C%BA%E5%9F%9F%E5%85%89-(Sphere-Light))  
 [9-8 聚光源 (Spot Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%908-%E8%81%9A%E5%85%89%E6%BA%90-(Spot-Light))  

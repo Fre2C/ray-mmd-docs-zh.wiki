@@ -2,8 +2,8 @@
 
 ## 9-1. 概述
 
-ray-mmd 中准备了如下表所示的附加光源。通过将这些光源作为辅助光源使用，可以营造出更多的氛围。  
-所有光源的衰减都遵循物理规律，即与距离的平方成反比。（DirectionalLight 除外）  
+Ray-MMD 中准备了如下表所示的附加光源。通过将这些光源作为辅助光源使用，可以营造出更多的氛围。
+所有光源的衰减都遵循物理规律，即与距离的平方成反比（DirectionalLight 除外）。
 
 | 文件名               | 说明                                  | 对应的fx文件夹    | 图片 |
 | :------------------- | :------------------------------------ | :--------------- | :- |
@@ -23,7 +23,8 @@ ray-mmd 中准备了如下表所示的附加光源。通过将这些光源作为
 每种光源都有有无阴影、有无高光等几种变体。这些变体由在「LightMap」标签页中设置的 fx 文件决定。  
 此外，有阴影的情况根据精度分为 Low 到 very high 共 4 种。
 
-* 示例图片（使用的光源是聚光灯）
+-   示例图片（使用的光源是聚光灯）
+
     | 有阴影 | 无阴影 |
     | :- | :- |
     | [![9_1_shadow_0_v152](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_shadow_0_v152.png)](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_shadow_0_v152.png) | [![9_1_shadow_1_v152](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_shadow_1_v152.png)](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_shadow_1_v152.png) |
@@ -34,7 +35,7 @@ ray-mmd 中准备了如下表所示的附加光源。通过将这些光源作为
 
 各光源的变体如下表所示。
 
-| 光源               | 有<br>阴影 | 无<br>阴影 | 有<br>高光 | 无<br>高光 | GIF | LED | IBL |
+| 光源               | 有阴影 | 无阴影 | 有高光 | 无高光 | GIF | LED | IBL |
 | :------------------- | :- | :- | :- | :- | :- | :- | :- |
 | DirectionalLight      | ✔ | ✔ | ✔ | ✔ | ― | ― | ― |
 | DiskLight             | ✔ | ✔ | ✔ | ✔ | ― | ― | ― |
@@ -53,7 +54,8 @@ ray-mmd 中准备了如下表所示的附加光源。通过将这些光源作为
 部分光源除了变体外，还可以使用雾效。  
 使用雾效可以将光源的光线可视化。
 
-* 示例图片（使用的光源是聚光源）
+-   示例图片（使用的光源是聚光源）
+
     | 有雾效 | 无雾效 |
     | :- | :- |
     | [![9_1_fog_0_v152](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_fog_0_v152.png)](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_fog_0_v152.png) | [![9_1_fog_1_v152](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_fog_1_v152.png)](https://raw.githubusercontent.com/Fre2C/ray-mmd-docs-zh/master/images/9_1_fog_1_v152.png) |

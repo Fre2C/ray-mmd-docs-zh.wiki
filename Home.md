@@ -4,45 +4,45 @@
 
 ## 目录
 
-1. [前言](1-1%20前言.md)  
-2. [下载](2-1%20下载.md)
-3. [文件夹说明](3-1%20文件夹说明.md)  
-4. [快速入门](4-1%20快速入门.md)  
+1. [前言](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/1%E2%80%901-%E5%89%8D%E8%A8%80)  
+2. [下载](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/2%E2%80%901-%E4%B8%8B%E8%BD%BD)
+3. [文件夹说明](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/3%E2%80%901-%E6%96%87%E4%BB%B6%E5%A4%B9%E8%AF%B4%E6%98%8E)  
+4. [快速入门](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/4%E2%80%901-%E5%BF%AB%E9%80%9F%E5%85%A5%E9%97%A8)  
 5. 全局设置与标签页  
-   5-1. [全局设置](5-1%20全局设置.md)  
-   5-2. [MME的「特效分配」标签页](5-2%20MME的「特效分配」标签页.md)
+   5-1. [全局设置](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/5%E2%80%901-%E5%85%A8%E5%B1%80%E8%AE%BE%E7%BD%AE)  
+   5-2. [MME的「特效分配」标签页](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/5%E2%80%902-MME%E7%9A%84%E3%80%8C%E7%89%B9%E6%95%88%E5%88%86%E9%85%8D%E3%80%8D%E6%A0%87%E7%AD%BE%E9%A1%B5)
 
-6. [ray_controller](6-1%20ray%20controller.md)  
+6. [ray_controller](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/6%E2%80%901-ray-controller)  
 7. Skybox  
-   7-1. [Skybox概要](7-1%20天空盒%20(Skybox).md)  
-   7-2. [Helipad GoldenHour](7-2%20Helipad%20GoldenHour.md)  
-   7-3. [Sky Hemisphere](7-3%20Sky%20Hemisphere.md)  
-   7-4. [Sky Night](7-4%20Sky%20Night.md)  
-   7-5. [Time of day](7-5%20Time%20of%20day.md)  
-   7-6. [Time of night](7-6%20Time%20of%20night.md)
+   7-1. [Skybox概要](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%901-%E5%A4%A9%E7%A9%BA%E7%9B%92-(Skybox))  
+   7-2. [Helipad GoldenHour](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%902-Helipad-GoldenHour)  
+   7-3. [Sky Hemisphere](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%903-Sky-Hemisphere)  
+   7-4. [Sky Night](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%904-Sky-Night)  
+   7-5. [Time of day](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%905-Time-of-day)  
+   7-6. [Time of night](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/7%E2%80%906-Time-of-night)
 
 8. 材质  
-   8-1. [材质 (Materials)](8-1%20材质%20(Materials).md)  
-   8-2. [材质参数](8-2%20材质参数.md)  
+   8-1. [材质 (Materials)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/8%E2%80%901-%E6%9D%90%E8%B4%A8-(Materials))  
+   8-2. [材质参数](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/8%E2%80%902-%E6%9D%90%E8%B4%A8%E5%8F%82%E6%95%B0)  
 
 9. 光源  
-   9-1. [光源概要](9-1%20光源%20(Lighting).md)  
-   9-2. [平行光 (Directional Light)](9-2%20平行光%20(Directional%20Light).md)  
-   9-3. [圆盘区域光 (Disk Light)](9-3%20圆盘区域光%20(Disk%20Light).md)  
-   9-4. [点光源 (Point Light)](9-4%20点光源%20(Point%20Light).md)  
-   9-5. [点光源IES (Point Light IES)](9-5%20点光源IES%20(Point%20Light%20IES).md)  
-   9-6. [方形区域光 (Rectangle Light)](9-6%20方形区域光%20(Rectangle%20Light).md)  
-   9-7. [球形区域光 (Sphere Light)](9-7%20球形区域光%20(Sphere%20Light).md)  
-   9-8. [聚光源 (Spot Light)](9-8%20聚光源%20(Spot%20Light).md)  
-   9-9. [聚光源IES (Spot Light IES)](9-9%20聚光源IES%20(Spot%20Light%20IES).md)  
-   9-10. [管状区域光 (Tube Light)](9-10%20管状区域光%20(Tube%20Light).md)  
+   9-1. [光源概要](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%901-%E5%85%89%E6%BA%90-(Lighting))  
+   9-2. [平行光 (Directional Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%902-%E5%B9%B3%E8%A1%8C%E5%85%89-(Directional-Light))  
+   9-3. [圆盘区域光 (Disk Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%903-%E5%9C%86%E7%9B%98%E5%8C%BA%E5%9F%9F%E5%85%89-(Disk-Light))  
+   9-4. [点光源 (Point Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%904-%E7%82%B9%E5%85%89%E6%BA%90-(Point-Light))  
+   9-5. [点光源IES (Point Light IES)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%905-%E7%82%B9%E5%85%89%E6%BA%90IES-(Point-Light-IES))  
+   9-6. [方形区域光 (Rectangle Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%906-%E6%96%B9%E5%BD%A2%E5%8C%BA%E5%9F%9F%E5%85%89-(Rectangle-Light))  
+   9-7. [球形区域光 (Sphere Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%907-%E7%90%83%E5%BD%A2%E5%8C%BA%E5%9F%9F%E5%85%89-(Sphere-Light))  
+   9-8. [聚光源 (Spot Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%908-%E8%81%9A%E5%85%89%E6%BA%90-(Spot-Light))  
+   9-9. [聚光源IES (Spot Light IES)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%909-%E8%81%9A%E5%85%89%E6%BA%90IES-(Spot-Light-IES))  
+   9-10. [管状区域光 (Tube Light)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/9%E2%80%9010-%E7%AE%A1%E7%8A%B6%E5%8C%BA%E5%9F%9F%E5%85%89-(Tube-Light))  
 
-10. [雾效 (Fog)](10-1%20雾效%20(Fog).md)  
-11. [Main](11-1%20Main.md)  
-12. [阴影 (Shadow)](12-1%20阴影%20(Shadow).md)  
-13. [轮廓线 (Outline)](13-1%20轮廓线%20(Outline).md)  
-14. [扩展 (Extension)](14-1%20扩展%20(Extension).md)  
-15. [工具 (Tools)](15-1%20工具%20(Tools).md)  
+10. [雾效 (Fog)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/10%E2%80%901-%E9%9B%BE%E6%95%88-(Fog))  
+11. [Main](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/11%E2%80%901-Main)  
+12. [阴影 (Shadow)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/12%E2%80%901-%E9%98%B4%E5%BD%B1-(Shadow))  
+13. [轮廓线 (Outline)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/13%E2%80%901-%E8%BD%AE%E5%BB%93%E7%BA%BF-(Outline))  
+14. [扩展 (Extension)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/14%E2%80%901-%E6%89%A9%E5%B1%95-(Extension))  
+15. [工具 (Tools)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/15%E2%80%901-%E5%B7%A5%E5%85%B7-(Tools))  
 
 <!--
 ## 原作者的许可协议

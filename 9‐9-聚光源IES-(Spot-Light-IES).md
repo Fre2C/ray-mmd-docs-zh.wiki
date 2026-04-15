@@ -5,7 +5,7 @@
 这是一款利用 IES 标准文件格式（照明器具的配光数据）的聚光灯。
 通过使用配光数据，可以再现照明器具的特性，例如光量不均等现象。
 
-此外，通过使用 ray-mmd 附带的工具转换 IES 文件，可以自制灯光。（请参照 「[15-1 工具 (Tools)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/15%E2%80%901-%E5%B7%A5%E5%85%B7-(Tools)#IES2HDR)」）。
+此外，通过使用 ray-mmd 附带的工具转换 IES 文件，可以自制灯光。（请参照「[15-1 工具 (Tools)](https://github.com/Fre2C/ray-mmd-docs-zh/wiki/15%E2%80%901-%E5%B7%A5%E5%85%B7-(Tools)#IES2HDR)」）。
 
 根据所分配的 fx 文件，可以使用以下效果：
 

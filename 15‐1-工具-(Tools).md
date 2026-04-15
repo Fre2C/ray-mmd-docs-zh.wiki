@@ -1,6 +1,6 @@
 # 15. 工具
 
-Tools文件夹中有两个用于ray-mmd的工具。
+Tools文件夹中有两个用于 Ray-MMD 的工具。
 一个是用于制作基于图像的天空盒的工具（cmft_rgbt_x1024），另一个是将点光源或聚光灯使用的IES（配光数据）文件转换为HDR的工具（IES2HDR）。
 它们都以zip格式压缩，使用前请先解压。
 
@@ -10,9 +10,9 @@ Tools文件夹中有两个用于ray-mmd的工具。
 
 此外，它也可用于Sphere Light IBL。
 
-在ray-mmd的readme.md的[Resources](https://github.com/ray-cast/ray-mmd#resources-)中有一些Radiance格式（扩展名.hdr）图像（HDRI）的链接，此外还有其他免费可用的HDRI。
+在 Ray-MMD 的readme.md的[Resources](https://github.com/ray-cast/ray-mmd#resources-)中有一些Radiance格式（扩展名.hdr）图像（HDRI）的链接，此外还有其他免费可用的HDRI。
 
-* 参考：[ハイダイナミックレンジイメージ](https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8)
+- 参考：[ハイダイナミックレンジイメージ](https://ja.wikipedia.org/wiki/%E3%83%8F%E3%82%A4%E3%83%80%E3%82%A4%E3%83%8A%E3%83%9F%E3%83%83%E3%82%AF%E3%83%AC%E3%83%B3%E3%82%B8%E3%82%A4%E3%83%A1%E3%83%BC%E3%82%B8)
 
 ### cmft_rgbt_x1024 文件列表
 
@@ -26,7 +26,7 @@ Tools文件夹中有两个用于ray-mmd的工具。
 | cmft_x86_high_rgbt.exe | 高精度：32位操作系统用转换工具 |
 | cmft_x86_medium_rgbt.exe | 中精度：32位操作系统用转换工具 |
 | LICENSE.txt | 许可证文本文件 |
- | README.png               | 使用说明图片
+| README.png               | 使用说明图片
 
 ### cmft_rgbt_x1024 使用方法
 
